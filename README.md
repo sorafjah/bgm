@@ -1,6 +1,6 @@
 # BGM集
 
-ゲームのBGMをGeminiに作ってもらいました。Geminiに頼めば、こんな曲もあっさりできます。 ページ: https://sorafjah.github.io/bgm/
+ゲームのBGMをGeminiに作ってもらいました。ページ: https://sorafjah.github.io/bgm/
 
 
 ## フィギュアスケート
