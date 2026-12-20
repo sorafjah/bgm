@@ -1,6 +1,6 @@
 # BGM集
 
-ゲームで使っているBGMです。Geminiに作ってもらいました。ダウンロードして、自由に使ってください。Geminiに頼めば、こんな曲もあっさりできます。 ページ: https://sorafjah.github.io/bgm/
+ゲームのBGMをGeminiに作ってもらいました。Geminiに頼めば、こんな曲もあっさりできます。 ページ: https://sorafjah.github.io/bgm/
 
 
 ## フィギュアスケート
@@ -25,3 +25,5 @@ https://sorafjah.github.io/battle3d/
 - `battle3d/kingslayers-overture.mp3` Kingslayer's Overture（0:56）
 - `battle3d/heart-of-the-colossus.mp3` Heart of the Colossus（2:25）
 - `battle3d/beneath-the-iron-weight.mp3` Beneath the Iron Weight（0:35）
+
+ご自由にお使いください。
