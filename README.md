@@ -1,12 +1,12 @@
 # BGM集
 
-ゲームで使っているBGM（Geminiで作成）。ページ: https://sorafjah.github.io/bgm/
+ゲームで使っているBGM。Geminiに作ってもらったBGMです。ダウンロードして、ご自由に使ってください。Geminiなどにお願いすれば、このくらいの曲はあっさりできます。ぜひ、あなただけのBGMを作ってみてください。 ページ: https://sorafjah.github.io/bgm/
 
 
 ## フィギュアスケート
 https://sorafjah.github.io/skate/
 
-- `skate/blue.mp3` ブルー（2:01）
+- `skate/dramatic.mp3` ドラマチック（2:01）
 - `skate/kirakira.mp3` キラキラ（2:05）
 - `skate/yuttari.mp3` ゆったり（2:01）
 
@@ -19,7 +19,7 @@ https://sorafjah.github.io/dekai/
 - `dekai/heartB.mp3` heartB（0:46）
 - `dekai/heartC.mp3` heartC（0:54）
 
-## バトル3D（試作）
+## バトル3D
 https://sorafjah.github.io/battle3d/
 
 - `battle3d/kingslayers-overture.mp3` Kingslayer's Overture（0:56）
