@@ -26,4 +26,14 @@ https://sorafjah.github.io/battle3d/
 - `battle3d/heart-of-the-colossus.mp3` Heart of the Colossus（2:25）
 - `battle3d/beneath-the-iron-weight.mp3` Beneath the Iron Weight（0:35）
 
+## リズムゲーム♪
+https://sorafjah.github.io/rhythm/
+
+- `rhythm/norinori-beat.mp3` ノリノリビート（1:09）
+- `rhythm/pikopiko.mp3` ピコピコ（1:16）
+- `rhythm/yaya-techno.mp3` ややテクノ（1:07）
+- `rhythm/wafu-electro.mp3` 和風エレクトロ（1:06）
+- `rhythm/guitar-rock.mp3` ギターロック（1:06）
+- `rhythm/latin.mp3` ごきげん（1:06）
+
 ご自由にお使いください。
