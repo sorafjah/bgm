@@ -1,6 +1,6 @@
 # BGM集
 
-ゲームで使っているBGM。Geminiに作ってもらったBGMです。ダウンロードして、ご自由に使ってください。Geminiなどにお願いすれば、このくらいの曲はあっさりできます。ぜひ、あなただけのBGMを作ってみてください。 ページ: https://sorafjah.github.io/bgm/
+ゲームで使っているBGMです。Geminiに作ってもらいました。ダウンロードして、自由に使ってください。Geminiに頼めば、こんな曲もあっさりできます。 ページ: https://sorafjah.github.io/bgm/
 
 
 ## フィギュアスケート
