@@ -40,5 +40,6 @@ https://sorafjah.github.io/rhythm/
 https://sorafjah.github.io/pww/
 
 - `pww/steel-against-the-thunder.mp3` Steel Against The Thunder（2:58）三味線・ギター・和太鼓の迫力満点な音楽
+- `pww/crown-of-the-conqueror.mp3` Crown of the Conqueror（2:54）シンフォニックなアリーナロック調のインストゥルメンタル
 
 ご自由にお使いください。
