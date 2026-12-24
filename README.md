@@ -36,4 +36,8 @@ https://sorafjah.github.io/rhythm/
 - `rhythm/guitar-rock.mp3` ギターロック（1:06）
 - `rhythm/latin.mp3` ごきげん（1:06）
 
+## そのほか
+
+- `other/steel-against-the-thunder.mp3` Steel Against The Thunder（2:58）三味線・ギター・和太鼓の迫力満点な音楽
+
 ご自由にお使いください。
