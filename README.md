@@ -4,6 +4,8 @@
 
 新しい曲が上です。
 
+- `montra/hiroba-tarantella.mp3` ひろばのタランテラ（1:00）ぶっとび！モンスタートラック https://sorafjah.github.io/montra/ — 作曲：Claude
+- `montra/bucchigiri-surf.mp3` ぶっちぎりサーフ（1:13）ぶっとび！モンスタートラック https://sorafjah.github.io/montra/ — 作曲：Claude
 - `town/mokkin-sanpo.mp3` 木琴のさんぽ（1:15）いろどりタウン https://sorafjah.github.io/town/ — 作曲：Claude
 - `town/kuchibue-omatsuri.mp3` 口笛のおまつり（1:06）いろどりタウン https://sorafjah.github.io/town/ — 作曲：Claude
 - `pww/crown-of-the-conqueror.mp3` Crown of the Conqueror（2:54）プロレスW https://sorafjah.github.io/pww/ — シンフォニックなアリーナロック調のインストゥルメンタル
