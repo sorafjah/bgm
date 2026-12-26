@@ -1,9 +1,11 @@
 # BGM集
 
-ゲームのBGMをGeminiに作ってもらいました。ページ: https://sorafjah.github.io/bgm/
+ゲームのBGMをGeminiとClaudeに作ってもらいました。ページ: https://sorafjah.github.io/bgm/
 
 新しい曲が上です。
 
+- `town/mokkin-sanpo.mp3` 木琴のさんぽ（1:15）いろどりタウン https://sorafjah.github.io/town/ — 作曲：Claude
+- `town/kuchibue-omatsuri.mp3` 口笛のおまつり（1:06）いろどりタウン https://sorafjah.github.io/town/ — 作曲：Claude
 - `pww/crown-of-the-conqueror.mp3` Crown of the Conqueror（2:54）プロレスW https://sorafjah.github.io/pww/ — シンフォニックなアリーナロック調のインストゥルメンタル
 - `pww/steel-against-the-thunder.mp3` Steel Against The Thunder（2:58）プロレスW https://sorafjah.github.io/pww/ — 三味線・ギター・和太鼓の迫力満点な音楽
 - `rhythm/norinori-beat.mp3` ノリノリビート（1:09）リズムゲーム♪ https://sorafjah.github.io/rhythm/
