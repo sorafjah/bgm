@@ -4,6 +4,9 @@
 
 新しい曲が上です。
 
+- `poyon/fukuramu-poyon.mp3` ふくらむポヨーン（1:02）ポヨーン！ふうせん https://sorafjah.github.io/poyon/ — 作曲：Claude
+- `poyon/chiisaku-shoot.mp3` ちいさくシュート（1:00）ポヨーン！ふうせん https://sorafjah.github.io/poyon/ — 作曲：Claude
+- `poyon/warawara-carnival.mp3` わらわらカーニバル（0:55）ポヨーン！ふうせん https://sorafjah.github.io/poyon/ — 作曲：Claude
 - `montra/hiroba-tarantella.mp3` ひろばのタランテラ（1:00）ぶっとび！モンスタートラック https://sorafjah.github.io/montra/ — 作曲：Claude
 - `montra/bucchigiri-surf.mp3` ぶっちぎりサーフ（1:13）ぶっとび！モンスタートラック https://sorafjah.github.io/montra/ — 作曲：Claude
 - `town/mokkin-sanpo.mp3` 木琴のさんぽ（1:15）いろどりタウン https://sorafjah.github.io/town/ — 作曲：Claude
